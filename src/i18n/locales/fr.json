@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "start": "Commencer"
+  },
+  "hero": {
+    "badge": "✨ Clarté, régularité, sérénité",
+    "title": "Reprends le contrôle de tes finances en toute",
+    "titleHighlight": "simplicité",
+    "subtitle": "Aider chacun à reprendre le contrôle de ses finances en toute simplicité, en cultivant la régularité et la clarté plutôt que la complexité et la culpabilité.",
+    "cta": "Commencer gratuitement",
+    "learnMore": "En savoir plus",
+    "stats": {
+      "simple": "Simple",
+      "simpleDesc": "Pas d'automatisation complexe",
+      "clear": "Clair",
+      "clearDesc": "Comprends chaque décision",
+      "serene": "Serein",
+      "sereneDesc": "À ton rythme"
+    }
+  },
+  "features": {
+    "title": "Une approche différente de tes finances",
+    "subtitle": "Noria n'automatise pas à ta place : Elle t'accompagne pour comprendre, ajuster et ritualiser tes décisions financières.",
+    "feature1": {
+      "title": "Une roue fluide qui avance à ton rythme",
+      "description": "Noria t'accompagne pour comprendre, ajuster et ritualiser tes décisions financières. Comme une roue fluide, tu avances pas à pas, sans stress."
+    },
+    "feature2": {
+      "title": "Pas d'automatisation à ta place",
+      "description": "Contrairement aux autres apps, Noria ne fait pas à ta place. Elle t'aide à comprendre et à prendre tes propres décisions éclairées."
+    },
+    "feature3": {
+      "title": "Construire, lire et faire évoluer ton patrimoine",
+      "description": "Avec clarté et sérénité, visualise ton patrimoine, comprends-le et fais-le grandir selon tes objectifs de vie."
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça marche ?",
+    "subtitle": "Comme une roue fluide qui avance à ton rythme",
+    "step1": {
+      "title": "Observe tes habitudes",
+      "description": "Comprends où va ton argent sans jugement. Noria t'aide à visualiser tes flux financiers avec clarté."
+    },
+    "step2": {
+      "title": "Ritualise tes décisions",
+      "description": "Crée des rituels financiers réguliers. Une fois par semaine, prends 10 minutes pour ajuster et planifier."
+    },
+    "step3": {
+      "title": "Fais évoluer ton patrimoine",
+      "description": "Avance à ton rythme. Chaque petite décision s'accumule pour construire ton avenir financier sereinement."
+    }
+  },
+  "cta": {
+    "title": "Prêt à reprendre le contrôle ?",
+    "subtitle": "Commence ton voyage vers la clarté financière. Pas de complexité, pas de culpabilité. Juste toi, tes finances et la sérénité.",
+    "start": "Commencer gratuitement",
+    "demo": "Voir une démo",
+    "trust": "Rejoins des milliers d'utilisateurs sereins",
+    "freeStart": "Gratuit pour commencer",
+    "secureData": "Données sécurisées",
+    "noAds": "Sans publicité"
+  },
+  "footer": {
+    "tagline": "Reprends le contrôle de tes finances."
+  },
+  "waitlist": {
+    "title": "Rejoins la liste d'attente",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Email",
+    "dateOfBirth": "Date de naissance",
+    "country": "Pays",
+    "language": "Langue",
+    "currency": "Devise",
+    "terms": "J'accepte les conditions générales d'utilisation",
+    "submit": "S'inscrire",
+    "successTitle": "Merci !",
+    "successMessage": "Nous avons bien enregistré votre inscription. Nous vous tiendrons informé du lancement de Noria.",
+    "errors": {
+      "required": "Ce champ est requis",
+      "email": "Email invalide",
+      "terms": "Vous devez accepter les conditions"
+    }
+  }
+}

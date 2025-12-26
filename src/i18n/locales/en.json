@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "start": "Get Started"
+  },
+  "hero": {
+    "badge": "✨ Clarity, regularity, serenity",
+    "title": "Take back control of your finances with",
+    "titleHighlight": "simplicity",
+    "subtitle": "Help everyone regain control of their finances with simplicity, cultivating regularity and clarity rather than complexity and guilt.",
+    "cta": "Get Started Free",
+    "learnMore": "Learn More",
+    "stats": {
+      "simple": "Simple",
+      "simpleDesc": "No complex automation",
+      "clear": "Clear",
+      "clearDesc": "Understand every decision",
+      "serene": "Serene",
+      "sereneDesc": "At your own pace"
+    }
+  },
+  "features": {
+    "title": "A different approach to your finances",
+    "subtitle": "Noria doesn't automate for you: It guides you to understand, adjust and ritualize your financial decisions.",
+    "feature1": {
+      "title": "A smooth wheel moving at your pace",
+      "description": "Noria guides you to understand, adjust and ritualize your financial decisions. Like a smooth wheel, you move forward step by step, without stress."
+    },
+    "feature2": {
+      "title": "No automation for you",
+      "description": "Unlike other apps, Noria doesn't do it for you. It helps you understand and make your own informed decisions."
+    },
+    "feature3": {
+      "title": "Build, read and grow your wealth",
+      "description": "With clarity and serenity, visualize your wealth, understand it and grow it according to your life goals."
+    }
+  },
+  "howItWorks": {
+    "title": "How does it work?",
+    "subtitle": "Like a smooth wheel moving at your pace",
+    "step1": {
+      "title": "Observe your habits",
+      "description": "Understand where your money goes without judgment. Noria helps you visualize your financial flows with clarity."
+    },
+    "step2": {
+      "title": "Ritualize your decisions",
+      "description": "Create regular financial rituals. Once a week, take 10 minutes to adjust and plan."
+    },
+    "step3": {
+      "title": "Grow your wealth",
+      "description": "Move at your own pace. Each small decision accumulates to build your financial future with serenity."
+    }
+  },
+  "cta": {
+    "title": "Ready to take back control?",
+    "subtitle": "Start your journey to financial clarity. No complexity, no guilt. Just you, your finances and serenity.",
+    "start": "Get Started Free",
+    "demo": "See a Demo",
+    "trust": "Join thousands of serene users",
+    "freeStart": "Free to start",
+    "secureData": "Secure data",
+    "noAds": "No ads"
+  },
+  "footer": {
+    "tagline": "Take back control of your finances."
+  },
+  "waitlist": {
+    "title": "Join the Waitlist",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "dateOfBirth": "Date of Birth",
+    "country": "Country",
+    "language": "Language",
+    "currency": "Currency",
+    "terms": "I accept the terms and conditions",
+    "submit": "Sign Up",
+    "successTitle": "Thank You!",
+    "successMessage": "We've successfully registered your signup. We'll keep you informed about Noria's launch.",
+    "errors": {
+      "required": "This field is required",
+      "email": "Invalid email",
+      "terms": "You must accept the terms",
+      "emailExists": "This email is already registered"
+    }
+  }
+}
