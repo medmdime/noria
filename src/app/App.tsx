@@ -110,15 +110,14 @@ export default function App() {
       </footer>
 
       <Dialog open={isWaitlistOpen} onOpenChange={setIsWaitlistOpen}>
-        <DialogContent className=" ">
+        <DialogContent className="sm:max-w-[600px] max-h-[85vh] overflow-y-auto">
           <DialogHeader>
-            <DialogTitle>{t("waitlist.title")}</DialogTitle>
-            <DialogDescription>{t("cta.subtitle")}</DialogDescription>
+            <DialogTitle>{t('waitlist.title')}</DialogTitle>
+            <DialogDescription>
+              {t('cta.subtitle')}
+            </DialogDescription>
           </DialogHeader>
-          <WaitlistForm
-            key={i18n.language}
-            onSuccess={() => setIsWaitlistOpen(false)}
-          />
+          <WaitlistForm key={i18n.language} onSuccess={() => setIsWaitlistOpen(false)} />
         </DialogContent>
       </Dialog>
     </div>
